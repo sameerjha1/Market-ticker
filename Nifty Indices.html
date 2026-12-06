@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Market Ticker</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #ffffff; overflow: hidden; }
+</style>
+</head>
+<body>
+
+<!-- TradingView Ticker Tape Widget BEGIN -->
+<div class="tradingview-widget-container">
+  <div class="tradingview-widget-container__widget"></div>
+  <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
+  {
+    "symbols": [
+      { "proName": "BSE:SENSEX",         "title": "SENSEX" },
+      { "proName": "NSE:NIFTY",          "title": "NIFTY" },
+      { "proName": "NSE:BANKNIFTY",      "title": "BANKNIFTY" },
+      { "proName": "NSE:CNX500",         "title": "NIFTY 500" },
+      { "proName": "NSE:NIFTYSMLCAP250", "title": "SMLCAP 250" },
+      { "proName": "NSE:NIFTYMIDSML400", "title": "MIDSML 400" }
+    ],
+    "showSymbolLogo": true,
+    "isTransparent": false,
+    "displayMode": "adaptive",
+    "colorTheme": "light",
+    "locale": "en"
+  }
+  </script>
+</div>
+<!-- TradingView Ticker Tape Widget END -->
+
+</body>
+</html>
